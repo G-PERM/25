@@ -1,2 +1,7 @@
 client_secret.json
 token.json
+youtube_api_key.txt
+update.log
+episodes.json.bak
+episodes.json.tmp
+__pycache__/
